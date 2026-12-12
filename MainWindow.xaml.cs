@@ -27,28 +27,144 @@ namespace MazliBoost
         private string detectedProcessName = "";
 
         private readonly Dictionary<string, string> knownGames =
-            new(StringComparer.OrdinalIgnoreCase)
-            {
-                { "GTA5", "Grand Theft Auto V" },
-                { "GTA5Enhanced", "Grand Theft Auto V Enhanced" },
-                { "RDR2", "Red Dead Redemption 2" },
-                { "WorldOfTanks", "World of Tanks" },
-                { "WorldOfTanksCE", "World of Tanks" },
-                { "cs2", "Counter-Strike 2" },
-                { "VALORANT-Win64-Shipping", "VALORANT" },
-                { "FortniteClient-Win64-Shipping", "Fortnite" },
-                { "RobloxPlayerBeta", "Roblox" },
-                { "eldenring", "Elden Ring" },
-                { "RocketLeague", "Rocket League" },
-                { "Overwatch", "Overwatch" },
-                { "OverwatchTest", "Overwatch" },
-                { "Terraria", "Terraria" },
-                { "HogwartsLegacy", "Hogwarts Legacy" },
-                { "Cyberpunk2077", "Cyberpunk 2077" },
-                { "witcher3", "The Witcher 3" },
-                { "BeamNG.drive", "BeamNG.drive" },
-                { "FactoryGame", "Satisfactory" }
-            };
+    new(StringComparer.OrdinalIgnoreCase)
+    {
+        // =====================================================
+        // ROCKSTAR GAMES
+        // =====================================================
+
+        { "GTA5", "Grand Theft Auto V" },
+        { "GTA5Enhanced", "Grand Theft Auto V Enhanced" },
+        { "GTA5_Enhanced", "Grand Theft Auto V Enhanced" },
+        { "RDR2", "Red Dead Redemption 2" },
+        { "larp", "Grand Theft Auto VI" },
+
+        // =====================================================
+        // WORLD OF TANKS
+        // =====================================================
+
+        { "WorldOfTanks", "World of Tanks" },
+        { "WorldOfTanksCE", "World of Tanks" },
+
+        // =====================================================
+        // COMPETITIVE / MULTIPLAYER
+        // =====================================================
+
+        { "cs2", "Counter-Strike 2" },
+        { "VALORANT-Win64-Shipping", "VALORANT" },
+        { "FortniteClient-Win64-Shipping", "Fortnite" },
+        { "r5apex", "Apex Legends" },
+        { "r5apex_dx12", "Apex Legends" },
+        { "League of Legends", "League of Legends" },
+        { "TFT", "Teamfight Tactics" },
+        { "Overwatch", "Overwatch 2" },
+        { "OverwatchTest", "Overwatch 2" },
+        { "RainbowSix", "Rainbow Six Siege" },
+        { "RainbowSix_Vulkan", "Rainbow Six Siege" },
+        { "BF6", "Battlefield 6" },
+        { "Marvel-Win64-Shipping", "Marvel Rivals" },
+        { "RustClient", "Rust" },
+        { "Rust", "Rust" },
+        { "deadlock", "Deadlock" },
+        { "Discovery", "THE FINALS" },
+        { "Discovery-d", "THE FINALS" },
+        { "discovery-e", "THE FINALS" },
+        { "Destiny2", "Destiny 2" },
+
+        // =====================================================
+        // SURVIVAL / SANDBOX
+        // =====================================================
+
+        { "RobloxPlayerBeta", "Roblox" },
+        { "Terraria", "Terraria" },
+        { "Risk Of Rain 2", "Risk of Rain 2" },
+        { "FactoryGame", "Satisfactory" },
+        { "FactoryGame-Win64-Shipping", "Satisfactory" },
+        { "Minecraft.Windows", "Minecraft" },
+
+        // =====================================================
+        // RPG / ACTION
+        // =====================================================
+
+        { "eldenring", "Elden Ring" },
+        { "HogwartsLegacy", "Hogwarts Legacy" },
+        { "Cyberpunk2077", "Cyberpunk 2077" },
+        { "witcher3", "The Witcher 3" },
+        { "bg3", "Baldur's Gate 3" },
+        { "bg3_dx11", "Baldur's Gate 3" },
+        { "sekiro", "Sekiro: Shadows Die Twice" },
+        { "MonsterHunterWorld", "Monster Hunter: World" },
+        { "MonsterHunterRise", "Monster Hunter Rise" },
+        { "dd2", "Dragon's Dogma 2" },
+        { "METAPHOR", "Metaphor: ReFantazio" },
+
+        // =====================================================
+        // FORZA / RACING
+        // =====================================================
+
+        { "RocketLeague", "Rocket League" },
+        { "BeamNG.drive", "BeamNG.drive" },
+        { "ForzaHorizon5", "Forza Horizon 5" },
+        { "ForzaHorizon6", "Forza Horizon 6" },
+        { "forza_gaming.desktop.x64_release_final", "Forza Motorsport" },
+
+        // =====================================================
+        // SHOOTERS
+        // =====================================================
+
+        { "HaloInfinite", "Halo Infinite" },
+        { "FarCry6", "Far Cry 6" },
+        { "DyingLightGame_x64_rwdi", "Dying Light 2" },
+        { "Starfield", "Starfield" },
+        { "AlanWake2", "Alan Wake 2" },
+        { "CoDSP", "Call of Duty" },
+        { "CoDMP", "Call of Duty" },
+        { "CoDUOSP", "Call of Duty" },
+        { "CoDUOMP", "Call of Duty" },
+
+        // =====================================================
+        // ACTION / ADVENTURE
+        // =====================================================
+
+        { "GenshinImpact", "Genshin Impact" },
+        { "PathOfExile", "Path of Exile" },
+        { "PathOfExileSteam", "Path of Exile" },
+        { "HorizonZeroDawn", "Horizon Zero Dawn" },
+        { "HorizonForbiddenWest", "Horizon Forbidden West" },
+        { "re8", "Resident Evil Village" },
+        { "StarRail", "Honkai: Star Rail" },
+        { "ffxiv_dx11", "Final Fantasy XIV" },
+        { "NMS", "No Man's Sky" },
+        { "Diablo IV", "Diablo IV" },
+        { "GoW", "God of War" },
+        { "GoWR", "God of War Ragnarök" },
+        { "JediSurvivor", "Star Wars Jedi: Survivor" },
+        { "Outlaws", "Star Wars Outlaws" },
+        { "Outlaws_Plus", "Star Wars Outlaws" },
+
+        // =====================================================
+        // BETHESDA
+        // =====================================================
+
+        { "Fallout4", "Fallout 4" },
+        { "FalloutNV", "Fallout: New Vegas" },
+        { "Fallout3", "Fallout 3" },
+        { "Oblivion", "The Elder Scrolls IV: Oblivion" },
+
+        // =====================================================
+        // OTHER
+        // =====================================================
+
+        { "StreetFighter6", "Street Fighter 6" },
+        { "Stardew Valley", "Stardew Valley" },
+        { "DOOMx64vk", "DOOM" },
+        { "DOOMEternalx64vk", "DOOM Eternal" },
+        { "BatmanAK", "Batman: Arkham Knight" },
+        { "Noita", "Noita" },
+        { "P3R", "Persona 3 Reload" },
+        { "P4G", "Persona 4 Golden" },
+        { "P5R", "Persona 5 Royal" }
+    };
 
         // =========================================================
         // LANGUAGE
