@@ -6,7 +6,8 @@ The goal is simple:
 
 > **Less background load. Better consistency. No snake oil.**
 
-MázliBoost is currently in **V0.1** development. It is intentionally small and straightforward, with more advanced optimizations planned for future releases.
+MázliBoost is currently in active development. It is intentionally small and straightforward, with more advanced optimizations planned for future releases.
+For now, the latest release: **V0.2.3.1**
 
 ---
 
