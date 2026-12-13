@@ -24,9 +24,11 @@
 
 
   <ItemGroup>
-    <EmbeddedResource Include="Langs\*.json">
-      <LogicalName>MazliBoost.Langs.%(Filename).json</LogicalName>
+    <None Remove="*.json" />
+
+    <EmbeddedResource Include="*.json">
+        <LogicalName>MazliBoost.Langs.%(Filename).json</LogicalName>
     </EmbeddedResource>
-  </ItemGroup>
+</ItemGroup>
 
 </Project>
